@@ -68,6 +68,9 @@ h1 { margin-bottom: 22px; font-size: clamp(2.55rem, 5vw, 4.6rem); line-height: 1
 .status-icon.success { color: var(--green-dark); background: #eaf8f3; }
 .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .section { max-width: 1240px; margin: 0 auto; padding: 105px 30px; }
+.demo-section { padding-top: 72px; }
+.demo-player { max-width: 1000px; margin: 0 auto; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: #08172b; box-shadow: 0 24px 60px rgba(16,35,61,.16); }
+.demo-player video { display: block; width: 100%; max-height: 640px; aspect-ratio: 16 / 9; background: #08172b; }
 .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; margin-bottom: 38px; }
 .section-heading.compact { margin-bottom: 26px; }
 .section-heading h2 { margin-bottom: 12px; font-size: clamp(2rem, 3vw, 3rem); line-height: 1.1; letter-spacing: -.035em; }
