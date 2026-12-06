@@ -49,6 +49,7 @@
             <span data-i18n="launch_local_app">Lancer l’application locale</span>
           </button>
           <a class="button button-secondary" href="#outils" data-i18n="view_checks">Voir les contrôles</a>
+          <a class="button button-secondary" href="#demo" data-i18n="view_demo">Voir la démo</a>
         </div>
         <div class="trust-row" aria-label="Garanties principales" data-i18n-aria-label="trust_label">
           <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5.1 3.4 9.4 8 11 4.6-1.6 8-5.9 8-11V5zm-1 14-4-4 1.4-1.4 2.6 2.6 5.6-5.6L18 9z"/></svg><span data-i18n="trust_local">Traitements locaux</span></span>
@@ -71,6 +72,22 @@
       <div><span class="status-icon">⌂</span><span><strong data-i18n="qod_bridge">Passerelle qodtools://</strong><small class="truncate" data-i18n="configure_each_computer">À configurer sur chaque poste</small></span></div>
       <div><span class="status-icon">14</span><span><strong data-i18n="catalog_loaded">Catalogue chargé</strong><small data-i18n="seven_domains">7 domaines métier</small></span></div>
       <button id="open-install-guide" class="text-button" type="button" data-i18n="view_guide">Voir le guide</button>
+    </section>
+
+    <section class="section demo-section" id="demo">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="demo_eyebrow">Démonstration</p>
+          <h2 data-i18n="demo_title">Découvrez QoD Tools en vidéo</h2>
+          <p data-i18n="demo_description">Une présentation guidée des contrôles qualité SIG et des fonctions de l’application.</p>
+        </div>
+      </div>
+      <div class="demo-player">
+        <video controls preload="metadata" playsinline poster="assets/accueil-qod-tools.png">
+          <source src="assets/qod-tools-demo-fr.mp4" type="video/mp4">
+          <span data-i18n="demo_unavailable">Votre navigateur ne peut pas lire cette vidéo.</span>
+        </video>
+      </div>
     </section>
 
     <section class="section" id="outils">
@@ -172,7 +189,7 @@
   <footer>
     <div class="brand footer-brand"><span class="brand-mark">QD</span><span><strong>QoD Tools</strong><small data-i18n="footer_brand_subtitle">Contrôles qualité SIG</small></span></div>
     <p data-i18n="footer_description">Portail public lié à une application locale — aucune couche SIG n’est téléversée.</p>
-    <div><a href="#outils" data-i18n="footer_checks">Contrôles</a><a href="#parcours" data-i18n="footer_workflow">Parcours</a><a href="#connexion" data-i18n="footer_connection">Connexion</a></div>
+    <div><a href="#demo" data-i18n="footer_demo">Démo</a><a href="#outils" data-i18n="footer_checks">Contrôles</a><a href="#parcours" data-i18n="footer_workflow">Parcours</a><a href="#connexion" data-i18n="footer_connection">Connexion</a></div>
   </footer>
 
   <dialog id="tool-dialog" aria-labelledby="dialog-title">
